@@ -1,0 +1,6 @@
+*.pdf
+__pycache__/
+fruits.csv
+books.csv
+books.json
+todo.json
